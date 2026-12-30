@@ -1,4 +1,4 @@
-TARGET = meofetch
+TARGET = friesfetch
 SRC = main.cpp
 
 all: $(TARGET)
