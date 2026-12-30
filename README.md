@@ -1,5 +1,5 @@
 # meofetch
-
+![Captura de friesfetch en Debian Trixie](friesfetch.png)
 Herramienta de información del sistema en formato fetch (estilo neofetch) desarrollada en C++ con arte ASCII personalizado y paleta de colores ANSI.
 
 ## Descripción
