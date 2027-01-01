@@ -9,3 +9,7 @@ $(TARGET): $(SRC)
 run:$(SRC)
 	g++ $(SRC) -o $(TARGET)
 	./$(TARGET)
+
+install:$(SRC)
+	mkdir -p ~/.local/bin
+	cp friesfetch ~/.local/bin/
